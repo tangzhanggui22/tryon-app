@@ -1,0 +1,4 @@
+{"name":"tryon-app","version":"1.0.0","description":"试衣软件：自动推荐尺码、滑杆贴合、上传照片试穿","main":"electron/main.js","license":"MIT",
+"scripts":{"start":"electron .","dist:win":"electron-builder --win nsis","dist:mac":"electron-builder --mac dmg","dist:linux":"electron-builder --linux AppImage"},
+"devDependencies":{"electron":"^33.0.0","electron-builder":"^25.0.0","@capacitor/core":"^6.0.0","@capacitor/cli":"^6.0.0","@capacitor/android":"^6.0.0"},
+"build":{"appId":"com.tangzhanggui.tryon","productName":"试衣软件","files":["index.html","manifest.webmanifest","icon.svg","sw.js","electron/**"]}}
